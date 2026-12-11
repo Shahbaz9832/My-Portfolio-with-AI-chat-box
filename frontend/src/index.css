@@ -1,0 +1,110 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---- Colour tokens (space-separated RGB so Tailwind opacity works) ---- */
+:root {
+  --paper: 232 236 227;
+  --ink: 18 32 26;
+  --muted: 74 90 81;
+  --accent: 15 90 63;
+  --mark: 216 240 60;
+  --on-mark: 18 32 26;
+  --band: 15 61 46;
+  --band-ink: 232 236 227;
+}
+
+.dark {
+  --paper: 12 19 15;
+  --ink: 230 235 226;
+  --muted: 160 172 163;
+  --accent: 216 240 60;
+  --band: 21 50 38;
+  --band-ink: 230 235 226;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: rgb(var(--paper));
+    color: rgb(var(--ink));
+    font-family: Newsreader, Georgia, serif;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    transition: background-color 0.3s, color 0.3s;
+  }
+
+  h1,
+  h2,
+  h3,
+  button {
+    font-family: "Bricolage Grotesque", system-ui, sans-serif;
+  }
+
+  ::selection {
+    background: rgb(var(--mark));
+    color: rgb(var(--on-mark));
+  }
+
+  :focus-visible {
+    outline: 2px solid rgb(var(--accent));
+    outline-offset: 3px;
+  }
+}
+
+@layer components {
+  /* Condensed display type (Bricolage width axis) */
+  .cond {
+    font-stretch: 75%;
+  }
+  .cond-md {
+    font-stretch: 85%;
+  }
+
+  /* Highlighter sweep used for links and hover states */
+  .hl {
+    background-image: linear-gradient(rgb(var(--mark)), rgb(var(--mark)));
+    background-repeat: no-repeat;
+    background-position: 0 100%;
+    background-size: 0% 100%;
+    transition: background-size 0.35s cubic-bezier(0.2, 0.7, 0.2, 1),
+      color 0.2s;
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+  }
+  .hl:hover,
+  .hl:focus-visible {
+    background-size: 100% 100%;
+    color: rgb(var(--on-mark));
+  }
+
+  .comma-list > li {
+    display: inline;
+  }
+  .comma-list > li:not(:last-child)::after {
+    content: ", ";
+  }
+}
+
+/* Dim sibling rows while one is hovered (pointer devices only) */
+@media (hover: hover) {
+  .skill-list:hover .skill-row:not(:hover) {
+    opacity: 0.3;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

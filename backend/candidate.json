@@ -1,0 +1,205 @@
+{
+    "personal_info": {
+        "name": "Shahbaz Ansari",
+        "professional_title": "Computer Science and Engineering Graduate",
+        "graduation_batch": 2026,
+        "location": "India",
+        "professional_summary": "A 2026 Computer Science and Engineering graduate with strong programming fundamentals and problem-solving skills. Hands-on experience building full-stack web applications and an AI-powered interview preparation platform, with a focus on backend development, authentication, REST APIs, and database management. Also worked on a machine-learning and IoT project involving object detection and edge deployment."
+    },
+    "education": [
+        {
+            "degree": "Bachelor of Technology (B.Tech)",
+            "field_of_study": "Computer Science and Engineering",
+            "institution": "Durgapur Institute of Advanced Technology and Management (DIATM)",
+            "start_date": "July 2022",
+            "end_date": "June 2026",
+            "cgpa": 7.08
+        },
+        {
+            "degree": "Class 12",
+            "board": null,
+            "status": "Completed"
+        },
+        {
+            "degree": "Class 10",
+            "board": "WBBSE",
+            "passing_year": 2019,
+            "status": "Completed"
+        }
+    ],
+    "technical_skills": {
+        "programming_languages": [
+            "Java",
+            "C++",
+            "JavaScript (ES6+)",
+            "SQL",
+            "Python"
+        ],
+        "frontend": [
+            "HTML5",
+            "CSS3",
+            "React.js",
+            "Tailwind CSS",
+            "GSAP"
+        ],
+        "backend": [
+            "Node.js",
+            "Express.js",
+            "Mongoose"
+        ],
+        "databases": [
+            "MongoDB",
+            "MySQL"
+        ],
+        "machine_learning_and_iot": [
+            "YOLOv8",
+            "OpenCV",
+            "PyTorch",
+            "TensorFlow Lite",
+            "ESP32-CAM"
+        ],
+        "tools_and_platforms": [
+            "Git",
+            "GitHub",
+            "Visual Studio Code",
+            "Vercel",
+            "Google Colab"
+        ],
+        "computer_science_fundamentals": [
+            "Data Structures and Algorithms",
+            "Object-Oriented Programming",
+            "Database Management Systems",
+            "Operating Systems",
+            "Computer Networks"
+        ]
+    },
+    "projects": [
+        {
+            "name": "Plastecure - Smart Bottle Detection System",
+            "category": "Machine Learning and IoT",
+            "project_type": "Team project",
+            "start_date": "August 2025",
+            "end_date": "November 2025",
+            "description": "A smart bottle detection system that uses computer vision to identify plastic bottles and supports a gamified reward mechanism.",
+            "key_contributions": [
+                "Worked with YOLOv8 and OpenCV to detect plastic bottles, with a reported detection accuracy of 92%.",
+                "Worked on dataset collection and annotation in YOLO format.",
+                "Contributed to a gamified reward mechanism with unique-ID logic for persistent user tracking.",
+                "Converted the trained Python model to TensorFlow Lite for deployment on ESP32-CAM."
+            ],
+            "technologies": [
+                "Python",
+                "YOLOv8",
+                "OpenCV",
+                "PyTorch",
+                "TensorFlow Lite",
+                "ESP32-CAM",
+                "Node.js",
+                "MongoDB"
+            ],
+            "github_url": "https://github.com/Shahbaz9832/Plastecure"
+        },
+        {
+            "name": "AI Interview Preparation Platform",
+            "category": "Full-Stack and AI Web Application",
+            "project_type": "Individual contribution details not fully specified",
+            "start_date": "April 2026",
+            "end_date": "May 2026",
+            "description": "A web platform for AI-assisted mock interview preparation.",
+            "key_contributions": [
+                "Built the application using a React-based frontend and Node.js/Express backend.",
+                "Used Gemini API for AI-powered mock interview functionality.",
+                "Used JWT-based authentication and MongoDB for application data."
+            ],
+            "technologies": [
+                "React.js",
+                "Node.js",
+                "Express.js",
+                "MongoDB",
+                "REST API",
+                "JWT",
+                "Gemini API"
+            ],
+            "github_url": "https://github.com/Shahbaz9832/AI-Interview-Preparation-Platform",
+            "live_url": "https://ai-interview-preparation-platform-five.vercel.app"
+        },
+        {
+            "name": "E-Commerce RESTful API",
+            "category": "Backend Development",
+            "start_date": "October 2025",
+            "description": "A backend project focused on building RESTful API functionality for an e-commerce application.",
+            "technologies": [
+                "Node.js",
+                "Express.js",
+                "MongoDB",
+                "Mongoose"
+            ],
+            "github_url": "https://github.com/Shahbaz9832/MERN-Stack-E-Commerce-Backend"
+        },
+        {
+            "name": "AI-Based Resume Builder Web Application",
+            "category": "Full-Stack Web Application",
+            "start_date": "February 2025",
+            "end_date": "March 2025",
+            "description": "A web application project for creating resumes with AI-related functionality.",
+            "technologies": [],
+            "github_url": "https://github.com/Shahbaz9832/AI-Based-Resume-Builder-Web-Application"
+        },
+        {
+            "name": "Note-Taking Web Application (Note Talk App)",
+            "category": "Web Application",
+            "start_date": "November 2025",
+            "description": "A web application for creating and managing notes.",
+            "technologies": [],
+            "github_url": "https://github.com/Shahbaz9832/Note-Taking-WebApplication"
+        },
+        {
+            "name": "iPhone Website",
+            "category": "Frontend Web Development",
+            "start_date": "December 2024",
+            "description": "A frontend website project based on an iPhone product experience.",
+            "technologies": []
+        }
+    ],
+    "experience": [
+        {
+            "role": "Front-End Web Development Intern",
+            "organization": "Edunet Foundation / IBM SkillsBuild, in collaboration with AICTE",
+            "start_date": "August 2025",
+            "end_date": "September 2025",
+            "description": "Completed a front-end web development internship.",
+            "skills_related": [
+                "HTML",
+                "CSS",
+                "JavaScript",
+                "Frontend Development"
+            ]
+        },
+        {
+            "role": "Full-Stack Web Development Intern",
+            "organization": "Elevance Skills Technology",
+            "description": "Participated in a full-stack web development internship opportunity.",
+            "status": "Internship details and dates require confirmation"
+        }
+    ],
+    "certifications": [],
+    "achievements": [],
+    "social_links": {
+        "github": "https://github.com/Shahbaz9832",
+        "linkedin": "https://www.linkedin.com/in/shahbaz-ansari-dev/",
+        "portfolio": null
+    },
+    "additional_information": {
+        "preferred_roles": [
+            "Full-Stack Developer",
+            "Backend Developer",
+            "Software Engineer",
+            "Junior Software Developer"
+        ],
+        "languages": ["English"],
+        "notes": [
+            "Project metrics and contributions are based on candidate-provided information and have not been independently verified.",
+            "Add verified certification names, achievement details, contact information, and LinkedIn URL when available."
+        ]
+    }
+}
